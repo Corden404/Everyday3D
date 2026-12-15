@@ -70,6 +70,18 @@ These are visual props. Check scale, orientation, and materials in your target a
 <a id="license"></a>
 ## License · 许可
 
-No reuse license has been selected yet. This README does not grant permission to redistribute, modify, or commercially use the assets.
+The contributors make the 3D models and preview images in Everyday3D available under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). To the fullest extent permitted by law, they waive their copyright and related rights in these assets.
 
-目前尚未选定素材许可协议。本说明暂未授予再分发、修改或商业使用的权限。
+**Anyone may use, copy, modify, redistribute, or sell these assets for any purpose, including commercial use.** You do not need to ask permission, notify the contributors, or give credit. If you’d like to help others find the collection, a link back to Everyday3D is appreciated. Credit is entirely optional.
+
+Everyday3D 的贡献者以 [CC0 1.0 通用](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans) 发布本仓库中的 3D 模型和预览图，在法律允许的最大范围内放弃其对这些素材享有的著作权及相关权利。
+
+**任何人均可出于任何目的免费使用、复制、修改、再分发或销售这些素材，包括用于商业项目。** 无需事先征得许可，无需通知贡献者，也无需署名或声明来源。如果你愿意，欢迎注明出处，帮助更多人找到这个项目。是否署名完全由你决定。
+
+**Optional credit · 自愿署名示例**
+
+> [Everyday3D](https://github.com/Corden404/Everyday3D) by Corden404 · CC0 1.0
+
+CC0 covers only rights the contributors hold. It does not affect third-party rights, trademarks, or patents. See the [full CC0 terms](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en).
+
+CC0 仅适用于贡献者自己享有的著作权及相关权利。第三方权利、商标权和专利权不受影响。
